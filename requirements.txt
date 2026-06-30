@@ -1,0 +1,10 @@
+# Core
+qdrant-client>=1.12
+
+# Recommended embeddings (real semantic quality). Pulls torch, so it's a heavy install.
+# Skip it for a quick spin: set EMBEDDING_PROVIDER=hashing and the demo runs with zero ML deps.
+sentence-transformers>=2.2
+
+# API (optional)
+fastapi>=0.110
+uvicorn>=0.29
